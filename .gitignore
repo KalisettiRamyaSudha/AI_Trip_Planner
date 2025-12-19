@@ -1,10 +1,10 @@
-# Python-generated files
 __pycache__/
-*.py[oc]
-build/
+*.pyc
+.env
+node_modules/
 dist/
-wheels/
-*.egg-info
-
-# Virtual environments
-.venv
+frontend/node_modules/
+frontend/dist/
+.DS_Store
+.env.local
+ai_trip_planner.egg-info/
